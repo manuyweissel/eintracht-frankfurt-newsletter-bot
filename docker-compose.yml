@@ -1,0 +1,22 @@
+services:
+  signal-api:
+    image: bbernhard/signal-cli-rest-api:latest
+    container_name: signal-api
+    restart: unless-stopped
+    ports:
+      # Host:Container. The container service always listens on 8080 internally.
+      # Map an arbitrary host port if 8080 is taken on the host.
+      - "2345:8080"
+    volumes:
+      - ./signal-cli-data:/home/.local/share/signal-cli
+    environment:
+      - MODE=native
+      # optional, helps keep signal-cli synced
+      - AUTO_RECEIVE_SCHEDULE=0 */6 * * *
+    networks:
+      - signal_net
+
+networks:
+  signal_net:
+    name: signal_net
+    driver: bridge

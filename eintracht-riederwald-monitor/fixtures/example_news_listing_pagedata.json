@@ -1,0 +1,44 @@
+{
+  "componentChunkName": "component---themes-gatsby-theme-ef-base-src-templates-news-overview-page-template-js",
+  "path": "/news/",
+  "result": {
+    "pageContext": {
+      "currentPage": 1,
+      "numPages": 301,
+      "newsList": [
+        {
+          "node": {
+            "uid": "record-177493-de",
+            "slug": "u16-kuert-sich-zum-meister-177493",
+            "full_slug": "/news/u16-kuert-sich-zum-meister-177493",
+            "content": "{\"title\":\"U16 k\u00fcrt sich zum Meister\",\"headline\":\"U16 k\u00fcrt sich zum Meister\"}"
+          }
+        },
+        {
+          "node": {
+            "uid": "record-177449-de",
+            "slug": "wochenticker-das-nlz-auf-einen-klick-kw-20-2026-177449",
+            "full_slug": "/news/wochenticker-das-nlz-auf-einen-klick-kw-20-2026-177449",
+            "content": "{\"title\":\"Wochenticker: Das NLZ auf einen Klick\",\"headline\":\"Wochenticker: Das NLZ auf einen Klick\"}"
+          }
+        },
+        {
+          "node": {
+            "uid": "record-177329-de",
+            "slug": "wochenticker-das-nlz-auf-einen-klick-kw-19-2026-177329",
+            "full_slug": "/news/wochenticker-das-nlz-auf-einen-klick-kw-19-2026-177329",
+            "content": "{\"title\":\"Wochenticker: Das NLZ auf einen Klick\"}"
+          }
+        },
+        {
+          "node": {
+            "uid": "record-other-de",
+            "slug": "u17-gewinnt-spiel-176000",
+            "full_slug": "/news/u17-gewinnt-spiel-176000",
+            "content": "{\"title\":\"U17 gewinnt souverän\"}"
+          }
+        }
+      ]
+    }
+  }
+}

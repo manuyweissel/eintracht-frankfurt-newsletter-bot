@@ -1,0 +1,16 @@
+services:
+  bot:
+    build: .
+    image: eintracht-riederwald-monitor:latest
+    container_name: eintracht-riederwald-monitor
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    networks:
+      - signal_net
+    restart: "no"
+
+networks:
+  signal_net:
+    external: true

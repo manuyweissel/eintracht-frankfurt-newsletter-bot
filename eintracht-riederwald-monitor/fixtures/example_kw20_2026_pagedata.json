@@ -1,0 +1,11 @@
+{
+  "componentChunkName": "component---themes-gatsby-theme-ef-base-src-templates-page-types-news-page-template-js",
+  "path": "/news/wochenticker-das-nlz-auf-einen-klick-kw-20-2026-177449",
+  "result": {
+    "data": {
+      "news": {
+        "content": "{\"title\":\"Wochenticker: Das NLZ auf einen Klick\",\"headline\":\"Wochenticker: Das NLZ auf einen Klick\",\"subline\":\"KW 20/2026\",\"teaser\":\"Wochenticker: Das NLZ auf einen Klick KW 20/2026\",\"text\":\"\",\"body\":[{\"uid\":1,\"component\":\"richtext_block\",\"text\":\"<p><i>Ob Ligaalltag oder News und Hintergr\u00fcnde aus dem Nachwuchsleistungszentrum: Mit unserem Wochenticker bleibst Du von Montag bis Sonntag auf dem Laufenden.</i></p>\"},{\"uid\":2,\"component\":\"heading_block\",\"headline\":\"Mittwoch, 13. Mai\",\"headline_level\":\"h2\"},{\"uid\":3,\"component\":\"richtext_block\",\"text\":\"<h4>+++U16: Matchball am Riederwald+++</h4><p>F\u00fcr die U16 bietet sich am Mittwochabend (19 Uhr) die Chance, die Meisterschaft in der B-Junioren Hessenliga vorzeitig perfekt zu machen. Mit einem Heimsieg im Stadtderby gegen den FSV Frankfurt am Riederwald k\u00f6nnten sich die jungen Adlertr\u00e4ger entscheidend absetzen.</p><p>Anpfiff vor heimischer Kulisse am Riederwald ist um 19 Uhr.</p>\"},{\"uid\":4,\"component\":\"table\",\"text\":\"Team|Datum|Uhrzeit|Gegner|A/H|Wettbewerb##NL##U21|15. Mai |19.30 Uhr |FC Eddersheim|A|LOTTO Hessenliga##NL##U19|17. Mai|11.00 Uhr |SV Rot-Weiss Walldorf|A|U19 DFB-Nachwuchsliga##NL##U16|13. Mai|19.00 Uhr|FSV Frankfurt|H|B-Junioren Hessenliga##NL##U15|13. Mai|18.30 Uhr|FC Kalbach|A|Hessischer BauCup##NL##U14|16. Mai|15.00 Uhr|TuS Makkabi Frankfurt|A|C-Junioren Hessenliga\"}]}"
+      }
+    }
+  }
+}

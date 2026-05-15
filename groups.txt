@@ -1,0 +1,24 @@
+name: Test
+id: group.aGZhcUpoQ0cvREV6bGhSNGFMNXdVemw3bEZxcHh6NjU1c2lmS0hGdlFKVT0=
+internal_id: hfaqJhCG/DEzlhR4aL5wUzl7lFqpxz655sifKHFvQJU=
+
+name: Sturm&Drang Open
+id: group.Wk9EZ3E5NEpOL2lXUTVObFVYdDludFhkK2YyWEMwaWlOdDRQZnU3c2pPbz0=
+internal_id: ZODgq94JN/iWQ5NlUXt9ntXd+f2XC0iiNt4Pfu7sjOo=
+
+name: Orga
+id: group.UVA1TjBzVWNabjlBaTM0RzBETE4wMlhHS2tNN2hoZGt0bDFEV1ZySXQzZz0=
+
+use 
+probably somethign like this: 
+$body = @{
+  message = "Testnachricht vom Frisbee Bot"
+  number = "+4917659833837"
+  recipients = @("group.aGZhcUpoQ0cvREV6bGhSNGFMNXdVemw3bEZxcHh6NjU1c2lmS0hGdlFKVT0=")
+} | ConvertTo-Json -Depth 10
+
+Invoke-RestMethod `
+  -Method POST `
+  -Uri "http://localhost:8080/v2/send" `
+  -ContentType "application/json" `
+  -Body $body

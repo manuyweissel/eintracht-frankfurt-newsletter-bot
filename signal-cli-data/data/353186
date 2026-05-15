@@ -1,0 +1,42 @@
+{
+  "version" : 10,
+  "timestamp" : 1778709022803,
+  "serviceEnvironment" : "LIVE",
+  "registered" : true,
+  "number" : "+4917659833837",
+  "username" : null,
+  "encryptedDeviceName" : "CiEFQVGLFEvZ37k2hxylpn+cG4YNQDYagdPZg1V8o+ODJ2ASEI8IHReBjp4aWY2S1hbENXgaFIiDhBdwg72+efu8CgqnL5NM3nR4",
+  "deviceId" : 3,
+  "isMultiDevice" : true,
+  "password" : "q+rDUnQbsTyQcZKDnCk7+Zod",
+  "aciAccountData" : {
+    "serviceId" : "ee1ff703-8adb-4056-8998-130ed772b55f",
+    "registrationId" : 1075,
+    "identityPrivateKey" : "gKpTPREm61XLZUaCLN/oja6RchrsCG1Wi23Vp9GC92s=",
+    "identityPublicKey" : "BcGmV4nfIctmMMyj7jIsM2wYDaO1KWjl9Kulroky3x91",
+    "nextPreKeyId" : 5478217,
+    "nextSignedPreKeyId" : 1127086,
+    "activeSignedPreKeyId" : 1127085,
+    "nextKyberPreKeyId" : 9969974,
+    "activeLastResortKyberPreKeyId" : 9969873
+  },
+  "pniAccountData" : {
+    "serviceId" : "PNI:5bd912ed-ce49-44b4-a9bf-818849970872",
+    "registrationId" : 4935,
+    "identityPrivateKey" : "ACeOg5Te6AQQ6+A+d2/xtlTtzWWKLkBHSmWfhIsSd0k=",
+    "identityPublicKey" : "BQ6OyUZIaCu6VpeYuAuqrfV5sk3Plsi0UAEx9X2+ntR6",
+    "nextPreKeyId" : 15360223,
+    "nextSignedPreKeyId" : 91068,
+    "activeSignedPreKeyId" : 91067,
+    "nextKyberPreKeyId" : 1088819,
+    "activeLastResortKyberPreKeyId" : 1088718
+  },
+  "registrationLockPin" : null,
+  "pinMasterKey" : null,
+  "storageKey" : null,
+  "accountEntropyPool" : "wy2egpbrpvc427h5ztpe6v2o5k0uo3ho4wxg0kmznmmop6coihasq1epcn2szl3v",
+  "mediaRootBackupKey" : "VPjqrokxzC6bO2vYzzYzRL5ft+pBbOL/b3deR2P6VMw=",
+  "profileKey" : "Yv28BLK3Bmwg115Z9ODIe4eiOx7qaJ0KzVCY94P/iSQ=",
+  "usernameLinkEntropy" : null,
+  "usernameLinkServerId" : null
+}
